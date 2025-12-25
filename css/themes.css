@@ -1,0 +1,134 @@
+/* 主题样式 */
+
+/* 蓝色主题 */
+#content.skin-blue {
+    background: linear-gradient(to bottom right, #e3f2fd, #bbdefb);
+    box-shadow: 0 15px 35px rgba(41, 128, 185, 0.15), 0 5px 15px rgba(0, 0, 0, 0.05);
+}
+
+#content.skin-blue .weather-details-container,
+#content.skin-blue .message-list,
+#content.skin-blue #location {
+    background-color: rgba(255, 255, 255, 0.85);
+}
+
+#content.skin-blue #weather {
+    background: linear-gradient(135deg, rgba(52, 152, 219, 0.2), rgba(41, 128, 185, 0.2));
+}
+
+/* 灰色主题 */
+#content.skin-gray {
+    background: linear-gradient(to bottom right, #f5f7fa, #e4e7eb);
+    box-shadow: 0 15px 35px rgba(108, 117, 125, 0.15), 0 5px 15px rgba(0, 0, 0, 0.05);
+}
+
+#content.skin-gray .weather-details-container,
+#content.skin-gray .message-list,
+#content.skin-gray #location {
+    background-color: rgba(255, 255, 255, 0.9);
+}
+
+#content.skin-gray #weather {
+    background: linear-gradient(135deg, rgba(108, 117, 125, 0.1), rgba(73, 80, 87, 0.1));
+}
+
+/* 复古主题 */
+#content.skin-brown {
+    background: linear-gradient(to bottom right, #fdf6e3, #fae5c9);
+    box-shadow: 0 15px 35px rgba(141, 110, 99, 0.15), 0 5px 15px rgba(0, 0, 0, 0.05);
+}
+
+#content.skin-brown .weather-details-container,
+#content.skin-brown .message-list,
+#content.skin-brown #location {
+    background-color: rgba(255, 255, 255, 0.9);
+}
+
+#content.skin-brown #weather {
+    background: linear-gradient(135deg, rgba(214, 162, 127, 0.1), rgba(181, 131, 90, 0.1));
+}
+
+/* 深色主题 */
+#content.skin-dark {
+    background: linear-gradient(to bottom right, #2c3e50, #34495e);
+    color: #ecf0f1;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.3), 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+#content.skin-dark .page-title,
+#content.skin-dark .temp-display,
+#content.skin-dark .condition-display,
+#content.skin-dark .city-display,
+#content.skin-dark .details-title,
+#content.skin-dark #now td,
+#content.skin-dark #messageBoard h3,
+#content.skin-dark .metric-label,
+#content.skin-dark .message-content {
+    color: #ecf0f1;
+}
+
+#content.skin-dark #now tr:nth-child(2) td,
+#content.skin-dark #now tr:nth-child(4) td,
+#content.skin-dark .metric-label {
+    color: #bdc3c7;
+}
+
+#content.skin-dark #location label,
+#content.skin-dark .skin-label {
+    color: #ecf0f1;
+}
+
+#content.skin-dark .weather-details-container,
+#content.skin-dark .message-list,
+#content.skin-dark #location {
+    background-color: rgba(44, 62, 80, 0.7);
+}
+
+#content.skin-dark #weather {
+    background: linear-gradient(135deg, rgba(52, 73, 94, 0.3), rgba(41, 128, 185, 0.3));
+}
+
+#content.skin-dark .metric-card,
+#content.skin-dark .message-item {
+    background-color: rgba(52, 73, 94, 0.8);
+    color: #ecf0f1;
+}
+
+#content.skin-dark #now tr:nth-child(odd) {
+    background-color: rgba(52, 73, 94, 0.6);
+}
+
+#content.skin-dark #now tr:nth-child(even) {
+    background-color: rgba(44, 62, 80, 0.8);
+}
+
+#content.skin-dark #messageInput {
+    background-color: rgba(52, 73, 94, 0.7);
+    color: #ecf0f1;
+    border-color: #3498db;
+}
+
+#content.skin-dark #messageInput::placeholder {
+    color: #95a5a6;
+}
+
+#content.skin-dark #citySelect {
+    background-color: rgba(52, 73, 94, 0.7);
+    color: #ecf0f1;
+    border-color: #3498db;
+}
+
+#content.skin-dark #citySelect option {
+    background-color: #2c3e50;
+    color: #ecf0f1;
+}
+
+#content.skin-dark .empty-message {
+    color: #7f8c8d;
+}
+
+/* 主题切换按钮样式 */
+#content.skin-dark .skin-btn:nth-child(2) { background-color: #3498db; }
+#content.skin-dark .skin-btn:nth-child(3) { background-color: #95a5a6; }
+#content.skin-dark .skin-btn:nth-child(4) { background-color: #e67e22; }
+#content.skin-dark .skin-btn:nth-child(5) { background-color: #1abc9c; }

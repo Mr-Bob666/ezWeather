@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>智能天气预报系统</title>
+
+    <!-- 引入依赖 -->
+    <script src="https://cdn.jsdelivr.net/npm/jquery@3.6.4/dist/jquery.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/vue@2.6.14/dist/vue.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- 引入样式 -->
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/themes.css">
+</head>
+<body>
+<div id="app">
+    <h1 class="page-title">🌤️ 智能天气预报系统</h1>
+
+    <!-- 控制区域 -->
+    <div class="controls">
+        <city-selector @city-change="handleCityChange"></city-selector>
+        <theme-switcher @theme-change="handleThemeChange"></theme-switcher>
+    </div>
+
+    <!-- 主要内容区域 -->
+    <div id="content" :class="currentTheme">
+        <!-- 天气显示 -->
+        <weather-display
+                v-if="weatherData && !loading"
+                :weather-data="weatherData"
+                :selected-city="selectedCity"
+        ></weather-display>
+
+        <!-- 加载状态 -->
+        <div class="loading" v-if="loading">
+            <div class="loading-spinner"></div>
+            <p>正在获取天气数据...</p>
+        </div>
+
+        <!-- 详细数据 -->
+        <weather-details
+                v-if="weatherData && !loading"
+                :weather-data="weatherData"
+        ></weather-details>
+
+        <!-- 错误提示 -->
+        <p class="error" v-if="error">
+            <i class="fas fa-exclamation-triangle"></i> {{ error }}
+        </p>
+
+        <!-- 留言板 -->
+        <message-board></message-board>
+    </div>
+
+    <div class="footer">
+        <p>数据来源：和风天气 | 使用Vue + jQuery构建 </p>
+    </div>
+</div>
+
+<!-- 引入JavaScript模块 -->
+<script type="module" src="js/main.js"></script>
+</body>
+</html>

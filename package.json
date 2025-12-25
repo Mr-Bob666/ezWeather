@@ -1,0 +1,16 @@
+{
+  "name": "weather-app-modular",
+  "version": "1.0.0",
+  "description": "模块化的天气预报应用",
+  "main": "js/main.js",
+  "scripts": {
+    "dev": "live-server . --port=8080",
+    "build": "echo '构建命令待配置'"
+  },
+  "keywords": ["weather", "vue", "jquery", "modular"],
+  "author": "Your Name",
+  "license": "MIT",
+  "devDependencies": {
+    "live-server": "^1.2.2"
+  }
+}
